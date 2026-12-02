@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>...</title>
+  <title>Happy 4th Monthsary!</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -144,8 +144,10 @@
       margin-bottom: 15px;
     }
 
-    /* JUSTIFIED HANDWRITTEN MESSAGE */
+    /* MESSAGE BOX */
     .message {
+      display: block;
+      width: 100%;
       max-width: 650px;
       margin: 0 auto 45px;
       padding: 25px;
@@ -154,40 +156,31 @@
       font-size: 23px;
       font-weight: 500;
       line-height: 1.7;
-      text-align: justify;
+      text-align: justify !important;
+      text-justify: inter-word;
       background: rgba(255, 250, 239, 0.48);
       border: 1px solid rgba(150, 117, 78, 0.13);
-      border-radius: 18px;
+      border-radius: 30px;
       box-shadow: 0 4px 15px rgba(100, 75, 45, 0.06);
     }
 
-    .message p {
-      margin-top: 15px;
-      text-align: justify;
+    /* MAIN LETTER */
+    .message .letter {
+      text-align: justify !important;
+      text-justify: inter-word;
+      margin: 0;
+    }
+
+    /* CLOSING MESSAGE */
+    .message .closing {
+      margin-top: 25px;
+      text-align: left;
     }
 
     /* SIGNATURE */
     .message .signature {
+      margin-top: 25px;
       text-align: left;
-    }
-
-    /* IMAGE GALLERY - NO CAPTIONS */
-    .gallery {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 25px;
-      max-width: 500px;
-      margin: 0 auto;
-    }
-
-    .gallery img {
-      display: block;
-      width: 100%;
-      max-width: 420px;
-      height: auto;
-      border-radius: 15px;
-      box-shadow: 0 5px 18px rgba(100, 60, 60, 0.15);
     }
 
     /* TABLET AND MOBILE */
@@ -244,7 +237,8 @@
     <h1 class="main-title">HAPPY 4TH MONTHSARY!!</h1>
 
     <div class="message">
-      <p>
+
+      <p class="letter">
         In case you were wondering—yes, you're still my favorite person to annoy.
         Nothing and no one will ever change that.
         You are stuck with me now! This may or may not be a threat.
@@ -252,18 +246,21 @@
         the camera does my writing dirty.
       </p>
 
-      <p>To many more months with you!</p>
+      <p class="closing">
+        To many more months with you!
+      </p>
 
       <p class="signature">
         With love,<br>
         Vie
       </p>
+
     </div>
 
   </main>
 
   <script>
-    // CREATE MORE SUBTLE, STRAIGHT PINK HEARTS
+    // CREATE SUBTLE, STRAIGHT PINK HEARTS
     const heartsContainer = document.getElementById('hearts');
 
     function createHeart() {
@@ -283,14 +280,14 @@
       }, 23000);
     }
 
-    // Create more hearts at a gentle pace
+    // CREATE INITIAL HEARTS
     for (let i = 0; i < 18; i++) {
       setTimeout(createHeart, i * 500);
     }
 
+    // CONTINUE CREATING HEARTS
     setInterval(createHeart, 700);
   </script>
 
 </body>
 </html>
-
