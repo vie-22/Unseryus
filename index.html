@@ -10,13 +10,16 @@
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
 
 <style>
+
+/* GENERAL */
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-html, body {
+html {
     min-height: 100%;
 }
 
@@ -24,6 +27,7 @@ body {
     font-family: 'Poppins', sans-serif;
     background: #F5EBDD;
     overflow-x: hidden;
+    min-height: 100vh;
 }
 
 /* FLOATING HEARTS */
@@ -31,9 +35,12 @@ body {
 .hearts {
     position: fixed;
     inset: 0;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
     pointer-events: none;
     overflow: hidden;
-    z-index: 0;
+    z-index: 1;
 }
 
 .heart {
@@ -42,6 +49,7 @@ body {
     color: #C98D9D;
     animation: float linear infinite;
     opacity: .4;
+    pointer-events: none;
 }
 
 @keyframes float {
@@ -49,30 +57,30 @@ body {
         transform: translateY(0) scale(1);
         opacity: .4;
     }
+
     100% {
         transform: translateY(-120vh) translateX(40px) scale(1.5);
         opacity: 0;
     }
 }
 
-/* FIXED FLOWERS */
+/* FLOWER DECORATIONS */
 
 .flower-decor {
     pointer-events: none;
 }
 
 .flower-decor img {
-    position: fixed !important;
+    position: fixed;
     display: block;
     height: auto;
     object-fit: contain;
-    opacity: .85;
-    mix-blend-mode: screen;
+    opacity: 1;
     pointer-events: none;
     z-index: 10;
 }
 
-/* LAPTOP FLOWERS */
+/* LAPTOP AND DESKTOP FLOWERS */
 
 .flower1 {
     width: 75px;
@@ -102,7 +110,7 @@ body {
     transform: rotate(-12deg);
 }
 
-/* MAIN CONTENT */
+/* MAIN PAGE */
 
 #mainPage {
     position: relative;
@@ -112,12 +120,16 @@ body {
     text-align: center;
 }
 
+/* TITLE */
+
 .main-title {
     font-family: 'Caveat', cursive;
     font-size: 55px;
     color: #A66F78;
     margin-bottom: 15px;
 }
+
+/* MESSAGE */
 
 .main-message {
     font-family: 'Caveat', cursive;
@@ -128,12 +140,13 @@ body {
     margin: 0 auto 35px;
 }
 
-/* IMAGE GALLERY */
+/* VERTICAL IMAGE GALLERY */
 
 .gallery {
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
     gap: 25px;
     width: 100%;
     max-width: 600px;
@@ -149,9 +162,10 @@ body {
     box-shadow: 0 8px 25px rgba(166, 111, 120, .15);
 }
 
-/* MOBILE */
+/* TABLET AND MOBILE */
 
 @media (max-width: 768px) {
+
     #mainPage {
         padding: 45px 15px;
     }
@@ -198,24 +212,41 @@ body {
     }
 }
 
+/* SMALL PHONES */
+
 @media (max-width: 430px) {
-    .flower1 { width: 85px; }
-    .flower2 { width: 105px; }
-    .flower3 { width: 85px; }
-    .flower4 { width: 95px; }
+
+    .flower1 {
+        width: 85px;
+    }
+
+    .flower2 {
+        width: 105px;
+    }
+
+    .flower3 {
+        width: 85px;
+    }
+
+    .flower4 {
+        width: 95px;
+    }
 }
+
 </style>
 </head>
 
 <body>
 
-<!-- FLOWERS: OUTSIDE THE MAIN CONTENT -->
+<!-- FLOWERS -->
 
 <div class="flower-decor">
+
     <img src="lily1.png" class="flower1" alt="Pink lily">
     <img src="lily2.png" class="flower2" alt="Lily bouquet">
     <img src="lily3.png" class="flower3" alt="Pink lilies">
     <img src="lily4.png" class="flower4" alt="Pink lily">
+
 </div>
 
 <!-- FLOATING HEARTS -->
@@ -225,34 +256,53 @@ body {
 <!-- MAIN PAGE -->
 
 <div id="mainPage">
-    <h1 class="main-title">For My Febylat :P</h1>
+
+    <h1 class="main-title">
+        For My Febylat :P
+    </h1>
 
     <p class="main-message">
         <!-- REPLACE THIS WITH YOUR MESSAGE -->
     </p>
 
+    <!-- IMAGE GALLERY -->
+
     <div class="gallery">
+
         <img src="image1.jpg" alt="Our picture 1">
+
         <img src="image2.jpg" alt="Our picture 2">
+
         <img src="image3.jpg" alt="Our picture 3">
+
+        <!-- ADD MORE PICTURES HERE -->
+
     </div>
+
 </div>
 
+<!-- JAVASCRIPT -->
+
 <script>
+
 const hearts = document.getElementById("hearts");
 
 for (let i = 0; i < 20; i++) {
+
     let h = document.createElement("div");
 
     h.className = "heart";
     h.innerHTML = "❤";
+
     h.style.left = Math.random() * 100 + "%";
     h.style.fontSize = (10 + Math.random() * 12) + "px";
     h.style.animationDuration = (12 + Math.random() * 8) + "s";
     h.style.animationDelay = Math.random() * 8 + "s";
 
     hearts.appendChild(h);
+
 }
+
 </script>
 
 </body>
