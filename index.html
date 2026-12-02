@@ -11,6 +11,8 @@
 
 <style>
 
+/* GENERAL */
+
 * {
     margin: 0;
     padding: 0;
@@ -19,11 +21,12 @@
 
 body {
     font-family: 'Poppins', sans-serif;
-    background: #ffd9e8;
+    background: #F5EBDD;
     overflow-x: hidden;
+    min-height: 100vh;
 }
 
-/* Floating Hearts */
+/* FLOATING HEARTS */
 
 .hearts {
     position: fixed;
@@ -34,25 +37,17 @@ body {
     z-index: 0;
 }
 
-.heart, .floating-img {
+.heart {
     position: absolute;
-    bottom: -80px;
+    bottom: -30px;
+    color: #C98D9D;
     animation: float linear infinite;
+    opacity: .4;
     pointer-events: none;
 }
 
-.heart {
-    color: #ff7ea8;
-    opacity: .45;
-}
-
-.floating-img {
-    width: 40px;
-    height: auto;
-    opacity: .65;
-}
-
 @keyframes float {
+
     0% {
         transform: translateY(0) scale(1);
         opacity: .4;
@@ -62,79 +57,73 @@ body {
         transform: translateY(-120vh) translateX(40px) scale(1.5);
         opacity: 0;
     }
+
 }
 
-/* Intro */
+/* FLORAL DECORATIONS */
 
-#intro {
-    height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    position: relative;
-    z-index: 2;
+.flower-decor {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 1;
 }
 
-#photo {
-    width: 250px;
-    height: 250px;
+.flower-decor img {
+    position: absolute;
+    height: auto;
     object-fit: contain;
-    cursor: pointer;
-    animation: heartbeat 1.6s ease-in-out infinite;
-    transition: transform .3s;
+    opacity: .85;
+    mix-blend-mode: screen;
 }
 
-.tap {
-    font-family: 'Caveat', cursive;
-    font-size: 30px;
-    color: #b84d73;
-    margin-top: 10px;
+/* Flower positions */
+
+.flower1 {
+    width: 105px;
+    top: 7%;
+    left: 3%;
+    transform: rotate(-15deg);
 }
 
-@keyframes heartbeat {
-    0%, 48%, 100% {
-        transform: scale(1);
-    }
-
-    12% {
-        transform: scale(1.12);
-    }
-
-    24% {
-        transform: scale(.98);
-    }
-
-    36% {
-        transform: scale(1.15);
-    }
+.flower2 {
+    width: 145px;
+    top: 32%;
+    right: 2%;
+    transform: rotate(12deg);
 }
 
-/* Loading */
-
-#loading {
-    display: none;
-    height: 100vh;
-    justify-content: center;
-    align-items: center;
-    font-size: 40px;
-    font-family: 'Caveat', cursive;
-    color: #b94d77;
+.flower3 {
+    width: 110px;
+    bottom: 8%;
+    left: 5%;
+    transform: rotate(10deg);
 }
 
-/* Main Page */
+.flower4 {
+    width: 125px;
+    bottom: 12%;
+    right: 4%;
+    transform: rotate(-12deg);
+}
+
+/* MAIN PAGE */
 
 #mainPage {
-    display: none;
+    display: block;
     position: relative;
     z-index: 2;
     min-height: 100vh;
-    padding: 50px 20px;
+    padding: 60px 20px;
     text-align: center;
     animation: fadeIn 1.5s ease;
 }
 
 @keyframes fadeIn {
+
     from {
         opacity: 0;
         transform: translateY(20px);
@@ -144,27 +133,30 @@ body {
         opacity: 1;
         transform: translateY(0);
     }
+
 }
 
-/* Main Text */
+/* TITLE */
 
 .main-title {
     font-family: 'Caveat', cursive;
     font-size: 55px;
-    color: #b84d73;
+    color: #A66F78;
     margin-bottom: 15px;
 }
+
+/* MESSAGE */
 
 .main-message {
     font-family: 'Caveat', cursive;
     font-size: 28px;
-    color: #713c52;
+    color: #69504D;
     line-height: 1.5;
     max-width: 750px;
     margin: 0 auto 35px;
 }
 
-/* Image Gallery */
+/* IMAGE GALLERY */
 
 .gallery {
     display: flex;
@@ -182,7 +174,7 @@ body {
     height: auto;
     object-fit: contain;
     border-radius: 15px;
-    box-shadow: 0 8px 25px rgba(184, 77, 115, .15);
+    box-shadow: 0 8px 25px rgba(166, 111, 120, .15);
     transition: transform .3s ease;
 }
 
@@ -190,13 +182,12 @@ body {
     transform: scale(1.04);
 }
 
-/* Mobile Responsive */
+/* TABLET */
 
 @media (max-width: 768px) {
 
-    #photo {
-        width: 210px;
-        height: 210px;
+    #mainPage {
+        padding: 45px 15px;
     }
 
     .main-title {
@@ -216,6 +207,66 @@ body {
         max-width: 350px;
     }
 
+    /* Smaller flowers */
+
+    .flower1 {
+        width: 75px;
+        top: 5%;
+        left: -5px;
+    }
+
+    .flower2 {
+        width: 95px;
+        top: 32%;
+        right: -10px;
+    }
+
+    .flower3 {
+        width: 75px;
+        bottom: 8%;
+        left: -8px;
+    }
+
+    .flower4 {
+        width: 85px;
+        bottom: 12%;
+        right: -8px;
+    }
+
+}
+
+/* SMALL PHONES */
+
+@media (max-width: 430px) {
+
+    .main-title {
+        font-size: 38px;
+    }
+
+    .main-message {
+        font-size: 21px;
+    }
+
+    .gallery img {
+        width: 90%;
+    }
+
+    .flower1 {
+        width: 60px;
+    }
+
+    .flower2 {
+        width: 75px;
+    }
+
+    .flower3 {
+        width: 60px;
+    }
+
+    .flower4 {
+        width: 70px;
+    }
+
 }
 
 </style>
@@ -223,29 +274,25 @@ body {
 
 <body>
 
-<!-- Floating Decorations -->
+<!-- FLOATING HEARTS -->
 
 <div class="hearts" id="hearts"></div>
 
-<!-- Intro -->
+<!-- SCATTERED LILIES -->
 
-<div id="intro">
+<div class="flower-decor">
 
-    <img src="car.png" id="photo" alt="Tap to open">
+    <img src="lily1.jpg" class="flower1" alt="Pink lily">
 
-    <div class="tap">
-        Don't be shy, tap me! 💗
-    </div>
+    <img src="lily2.jpg" class="flower2" alt="Lily bouquet">
+
+    <img src="lily3.jpg" class="flower3" alt="Pink lilies">
+
+    <img src="lily4.jpg" class="flower4" alt="Pink lily">
 
 </div>
 
-<!-- Loading -->
-
-<div id="loading">
-    <span id="loadingText">Loading Vie's message</span>
-</div>
-
-<!-- Main Page -->
+<!-- MAIN PAGE -->
 
 <div id="mainPage">
 
@@ -254,9 +301,12 @@ body {
     </h1>
 
     <p class="main-message">
-        <!-- PUT YOUR MESSAGE HERE -->
-        Insert your message here, my love. 
+
+        <!-- REPLACE THIS WITH YOUR MESSAGE -->
+
+        Insert your message here, my love.
         You can write as much as you want!
+
     </p>
 
     <!-- IMAGE GALLERY -->
@@ -269,19 +319,21 @@ body {
 
         <img src="image3.jpg" alt="Our picture 3">
 
-        <!-- ADD MORE IMAGES HERE -->
+        <!-- ADD MORE PICTURES HERE -->
 
     </div>
 
 </div>
 
+<!-- JAVASCRIPT -->
+
 <script>
 
-// Floating Hearts
+// FLOATING HEARTS
 
 const hearts = document.getElementById("hearts");
 
-for (let i = 0; i < 25; i++) {
+for (let i = 0; i < 20; i++) {
 
     let h = document.createElement("div");
 
@@ -294,63 +346,8 @@ for (let i = 0; i < 25; i++) {
     h.style.animationDelay = Math.random() * 8 + "s";
 
     hearts.appendChild(h);
+
 }
-
-// Floating Lilies
-
-for (let i = 0; i < 10; i++) {
-
-    let img = document.createElement("img");
-
-    img.className = "floating-img";
-    img.src = "lily.png";
-
-    img.style.left = Math.random() * 100 + "%";
-    img.style.width = (25 + Math.random() * 20) + "px";
-    img.style.animationDuration = (15 + Math.random() * 8) + "s";
-    img.style.animationDelay = Math.random() * 8 + "s";
-
-    hearts.appendChild(img);
-}
-
-// Intro Click
-
-const photo = document.getElementById("photo");
-const intro = document.getElementById("intro");
-const loading = document.getElementById("loading");
-const mainPage = document.getElementById("mainPage");
-const loadingText = document.getElementById("loadingText");
-
-let dots = 0;
-
-let loadingInterval;
-
-photo.onclick = () => {
-
-    intro.style.display = "none";
-    loading.style.display = "flex";
-
-    loadingInterval = setInterval(() => {
-
-        dots = (dots + 1) % 4;
-
-        loadingText.textContent =
-            "Loading Vie's message" + ".".repeat(dots);
-
-    }, 450);
-
-    setTimeout(() => {
-
-        clearInterval(loadingInterval);
-
-        loading.style.display = "none";
-        mainPage.style.display = "block";
-
-        window.scrollTo(0, 0);
-
-    }, 2500);
-
-};
 
 </script>
 
