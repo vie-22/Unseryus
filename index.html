@@ -2,279 +2,273 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>For My Febylat :P</title>
 
-<title>HAPPY 4TH MONTHSARY!!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
-
-<style>
-
-/* GENERAL */
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html {
-    min-height: 100%;
-    overflow-x: clip;
-}
-
-body {
-    font-family: 'Poppins', sans-serif;
-    background: #F5EBDD;
-    min-height: 100vh;
-}
-
-/* FLOATING HEARTS */
-
-.hearts {
-    position: fixed;
-    inset: 0;
-    pointer-events: none;
-    overflow: hidden;
-    z-index: 1;
-}
-
-.heart {
-    position: absolute;
-    bottom: -30px;
-    color: #C98D9D;
-    animation: float linear infinite;
-    opacity: .4;
-}
-
-@keyframes float {
-    0% {
-        transform: translateY(0) scale(1);
-        opacity: .4;
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
     }
 
-    100% {
-        transform: translateY(-120vh) translateX(40px) scale(1.5);
+    html {
+      min-height: 100%;
+      overflow-x: clip;
+    }
+
+    body {
+      min-height: 100vh;
+      background: #F5EBDD;
+      font-family: 'Poppins', sans-serif;
+      overflow-x: clip;
+      position: relative;
+    }
+
+    /* FLOATING HEARTS */
+    .hearts {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .heart {
+      position: absolute;
+      bottom: -30px;
+      color: #e9a6b5;
+      opacity: 0.65;
+      animation: floatUp linear infinite;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) rotate(0deg);
         opacity: 0;
-    }
-}
-
-/* FIXED FLOWERS */
-
-.fixed-flower {
-    position: fixed !important;
-    display: block;
-    height: auto;
-    object-fit: contain;
-    opacity: 1;
-    pointer-events: none;
-    z-index: 1000;
-}
-
-/* LAPTOP FLOWERS */
-
-.flower1 {
-    width: 75px;
-    top: 3%;
-    left: 2%;
-    transform: rotate(-15deg);
-}
-
-.flower2 {
-    width: 95px;
-    top: 30%;
-    right: 2%;
-    transform: rotate(12deg);
-}
-
-.flower3 {
-    width: 85px;
-    bottom: 2%;
-    left: 2%;
-    transform: rotate(10deg);
-}
-
-.flower4 {
-    width: 90px;
-    bottom: 5%;
-    right: 2%;
-    transform: rotate(-12deg);
-}
-
-/* MAIN PAGE */
-
-#mainPage {
-    position: relative;
-    z-index: 2;
-    min-height: 100vh;
-    padding: 60px 20px;
-    text-align: center;
-}
-
-/* TITLE */
-
-.main-title {
-    font-family: 'Caveat', cursive;
-    font-size: 55px;
-    color: #A66F78;
-    margin-bottom: 15px;
-}
-
-/* MESSAGE */
-
-.main-message {
-    font-family: 'Caveat', cursive;
-    font-size: 28px;
-    color: #69504D;
-    line-height: 1.5;
-    max-width: 750px;
-    margin: 0 auto 35px;
-}
-
-/* IMAGE GALLERY */
-
-.gallery {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 25px;
-    width: 100%;
-    max-width: 600px;
-    margin: 0 auto;
-}
-
-.gallery img {
-    width: 100%;
-    max-width: 400px;
-    height: auto;
-    object-fit: contain;
-    border-radius: 15px;
-    box-shadow: 0 8px 25px rgba(166, 111, 120, .15);
-}
-
-/* MOBILE */
-
-@media (max-width: 768px) {
-
-    #mainPage {
-        padding: 45px 15px;
+      }
+      15% {
+        opacity: 0.65;
+      }
+      85% {
+        opacity: 0.65;
+      }
+      100% {
+        transform: translateY(-110vh) rotate(35deg);
+        opacity: 0;
+      }
     }
 
-    .main-title {
-        font-size: 42px;
-    }
-
-    .main-message {
-        font-size: 23px;
-    }
-
-    .gallery {
-        gap: 15px;
-    }
-
-    .gallery img {
-        width: 85%;
-        max-width: 350px;
+    /* FIXED FLOWER DECORATIONS */
+    .fixed-flower {
+      position: fixed !important;
+      display: block;
+      height: auto;
+      object-fit: contain;
+      opacity: 1;
+      pointer-events: none;
+      z-index: 1000;
     }
 
     .flower1 {
-        width: 100px;
-        top: 5%;
-        left: -10px;
+      width: 75px;
+      top: 3%;
+      left: 2%;
+      transform: rotate(-15deg);
     }
 
     .flower2 {
-        width: 125px;
-        top: 30%;
-        right: -15px;
+      width: 95px;
+      top: 30%;
+      right: 2%;
+      transform: rotate(12deg);
     }
 
     .flower3 {
-        width: 100px;
-        bottom: 2%;
-        left: -10px;
+      width: 85px;
+      bottom: 2%;
+      left: 2%;
+      transform: rotate(10deg);
     }
 
     .flower4 {
+      width: 90px;
+      bottom: 5%;
+      right: 2%;
+      transform: rotate(-12deg);
+    }
+
+    /* MAIN CONTENT */
+    #mainPage {
+      position: relative;
+      z-index: 2;
+      min-height: 100vh;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .main-title {
+      font-family: 'Caveat', cursive;
+      font-size: clamp(2.5rem, 7vw, 4rem);
+      font-weight: 700;
+      color: #9b5368;
+      margin-bottom: 15px;
+    }
+
+    .message {
+      max-width: 650px;
+      margin: 0 auto 45px;
+      padding: 25px;
+      color: #684d50;
+      font-size: 15px;
+      line-height: 1.9;
+      background: rgba(255, 255, 255, 0.4);
+      border-radius: 18px;
+    }
+
+    .gallery {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 25px;
+      max-width: 500px;
+      margin: 0 auto;
+    }
+
+    .gallery img {
+      display: block;
+      width: 100%;
+      max-width: 420px;
+      height: auto;
+      border-radius: 15px;
+      box-shadow: 0 5px 18px rgba(100, 60, 60, 0.15);
+    }
+
+    /* TABLET AND MOBILE */
+    @media (max-width: 768px) {
+      #mainPage {
+        padding: 75px 18px;
+      }
+
+      .flower1 {
+        width: 100px;
+        top: 5%;
+        left: 1%;
+      }
+
+      .flower2 {
+        width: 125px;
+        top: 30%;
+        right: 1%;
+      }
+
+      .flower3 {
+        width: 100px;
+        bottom: 2%;
+        left: 1%;
+      }
+
+      .flower4 {
         width: 110px;
         bottom: 5%;
-        right: -12px;
+        right: 1%;
+      }
     }
-}
 
-/* SMALL PHONES */
+    /* IPHONE-SIZED SCREENS */
+    @media (max-width: 430px) {
+      #mainPage {
+        padding: 85px 15px;
+      }
 
-@media (max-width: 430px) {
+      .flower1 {
+        width: 85px;
+      }
 
-    .flower1 { width: 85px; }
-    .flower2 { width: 105px; }
-    .flower3 { width: 85px; }
-    .flower4 { width: 95px; }
+      .flower2 {
+        width: 105px;
+      }
 
-}
+      .flower3 {
+        width: 85px;
+      }
 
-</style>
+      .flower4 {
+        width: 95px;
+      }
+
+      .main-title {
+        font-size: 2.8rem;
+      }
+
+      .message {
+        font-size: 14px;
+        padding: 20px;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<!-- FLOWERS DIRECTLY INSIDE BODY -->
+  <!-- FLOWERS: kept directly inside the body -->
+  <img src="lily1.png" class="fixed-flower flower1" alt="Pink lily">
+  <img src="lily2.png" class="fixed-flower flower2" alt="Pink lily">
+  <img src="lily3.png" class="fixed-flower flower3" alt="Pink lily">
+  <img src="lily4.png" class="fixed-flower flower4" alt="Pink lily">
 
-<img src="lily1.png" class="fixed-flower flower1" alt="Pink lily">
-<img src="lily2.png" class="fixed-flower flower2" alt="Lily bouquet">
-<img src="lily3.png" class="fixed-flower flower3" alt="Pink lilies">
-<img src="lily4.png" class="fixed-flower flower4" alt="Pink lily">
+  <!-- FLOATING HEARTS -->
+  <div class="hearts" id="hearts"></div>
 
-<!-- FLOATING HEARTS -->
+  <!-- MAIN PAGE -->
+  <main id="mainPage">
 
-<div class="hearts" id="hearts"></div>
+    <h1 class="main-title">For My Febylat :P</h1>
 
-<!-- MAIN PAGE -->
-
-<div id="mainPage">
-
-    <h1 class="main-title">
-        For My Febylat :P
-    </h1>
-
-    <p class="main-message">
-        <!-- REPLACE THIS WITH YOUR MESSAGE -->
-    </p>
-
-    <div class="gallery">
-
-        <img src="image1.jpg" alt="Our picture 1">
-        <img src="image2.jpg" alt="Our picture 2">
-        <img src="image3.jpg" alt="Our picture 3">
-
+    <div class="message">
+      <!-- Replace this with your personal message -->
+      Put your message for Feby here. You can write as much as you want!
     </div>
 
-</div>
+    <!-- PHOTO GALLERY -->
+    <div class="gallery">
+      <img src="image1.jpg" alt="Our first memory">
+      <img src="image2.jpg" alt="Another memory">
+      <img src="image3.jpg" alt="Another special memory">
+    </div>
 
-<!-- FLOATING HEART SCRIPT -->
+  </main>
 
-<script>
+  <script>
+    // CREATE FLOATING HEARTS
+    const heartsContainer = document.getElementById('hearts');
 
-const hearts = document.getElementById("hearts");
+    function createHeart() {
+      const heart = document.createElement('span');
 
-for (let i = 0; i < 20; i++) {
+      heart.classList.add('heart');
+      heart.innerHTML = '♥';
 
-    let h = document.createElement("div");
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.fontSize = (12 + Math.random() * 18) + 'px';
+      heart.style.animationDuration = (7 + Math.random() * 7) + 's';
 
-    h.className = "heart";
-    h.innerHTML = "❤";
+      heartsContainer.appendChild(heart);
 
-    h.style.left = Math.random() * 100 + "%";
-    h.style.fontSize = (10 + Math.random() * 12) + "px";
-    h.style.animationDuration = (12 + Math.random() * 8) + "s";
-    h.style.animationDelay = Math.random() * 8 + "s";
+      setTimeout(() => {
+        heart.remove();
+      }, 15000);
+    }
 
-    hearts.appendChild(h);
-
-}
-
-</script>
+    setInterval(createHeart, 700);
+  </script>
 
 </body>
 </html>
