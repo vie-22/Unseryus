@@ -97,8 +97,8 @@ body {
 }
 
 .flower3 {
-    width: 110px;
-    bottom: 8%;
+    width: 135px;
+    bottom: 2%;
     left: 5%;
     transform: rotate(10deg);
 }
@@ -156,21 +156,23 @@ body {
     margin: 0 auto 35px;
 }
 
-/* IMAGE GALLERY */
+
+    /* VERTICAL IMAGE GALLERY */
 
 .gallery {
     display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
+    flex-direction: column;
     align-items: center;
-    gap: 20px;
-    max-width: 1100px;
+    justify-content: center;
+    gap: 25px;
+    width: 100%;
+    max-width: 600px;
     margin: 0 auto;
 }
 
 .gallery img {
-    width: 280px;
-    max-width: 100%;
+    width: 100%;
+    max-width: 400px;
     height: auto;
     object-fit: contain;
     border-radius: 15px;
@@ -179,7 +181,7 @@ body {
 }
 
 .gallery img:hover {
-    transform: scale(1.04);
+    transform: scale(1.03);
 }
 
 /* TABLET */
@@ -222,10 +224,10 @@ body {
     }
 
     .flower3 {
-        width: 75px;
-        bottom: 8%;
-        left: -8px;
-    }
+    width: 90px;
+    bottom: 2%;
+    left: -5px;
+}
 
     .flower4 {
         width: 85px;
@@ -300,9 +302,6 @@ body {
     <p class="main-message">
 
         <!-- REPLACE THIS WITH YOUR MESSAGE -->
-
-        Insert your message here, my love.
-        You can write as much as you want!
 
     </p>
 
