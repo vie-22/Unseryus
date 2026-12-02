@@ -62,54 +62,35 @@ body {
 
 /* FLORAL DECORATIONS */
 
-.flower-decor {
-    position: fixed;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    pointer-events: none;
-    overflow: hidden;
-    z-index: 1;
-}
-
 .flower-decor img {
-    position: absolute;
-    height: auto;
-    object-fit: contain;
-    opacity: .85;
-    mix-blend-mode: screen;
+    position: fixed !important;
 }
 
-/* Flower positions */
+/* Keep each flower in place */
 
 .flower1 {
-    width: 105px;
-    top: 7%;
-    left: 3%;
-    transform: rotate(-15deg);
+    top: 5%;
+    left: -10px;
+    transform: rotate(-15deg) !important;
 }
 
 .flower2 {
-    width: 145px;
-    top: 32%;
-    right: 2%;
-    transform: rotate(12deg);
+    top: 30%;
+    right: -15px;
+    transform: rotate(12deg) !important;
 }
 
 .flower3 {
-    width: 135px;
     bottom: 2%;
-    left: 5%;
-    transform: rotate(10deg);
+    left: -10px;
+    transform: rotate(10deg) !important;
 }
 
 .flower4 {
-    width: 125px;
-    bottom: 12%;
-    right: 4%;
-    transform: rotate(-12deg);
+    bottom: 5%;
+    right: -12px;
+    transform: rotate(-12deg) !important;
 }
-
 /* MAIN PAGE */
 
 #mainPage {
