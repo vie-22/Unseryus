@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>HAPPY 4TH MONTHSARY!! </title>
+<title>HAPPY 4TH MONTHSARY!!</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
 
@@ -19,6 +19,10 @@
     box-sizing: border-box;
 }
 
+html {
+    min-height: 100%;
+}
+
 body {
     font-family: 'Poppins', sans-serif;
     background: #F5EBDD;
@@ -30,8 +34,10 @@ body {
 
 .hearts {
     position: fixed;
+    inset: 0;
     width: 100%;
-    height: 100%;
+    height: 100vh;
+    height: 100dvh;
     pointer-events: none;
     overflow: hidden;
     z-index: 0;
@@ -47,7 +53,6 @@ body {
 }
 
 @keyframes float {
-
     0% {
         transform: translateY(0) scale(1);
         opacity: .4;
@@ -57,44 +62,62 @@ body {
         transform: translateY(-120vh) translateX(40px) scale(1.5);
         opacity: 0;
     }
-
 }
 
-/* FLORAL DECORATIONS */
+/* FLOWER DECORATIONS */
+
+.flower-decor {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    pointer-events: none;
+    z-index: 5;
+}
 
 .flower-decor img {
-    position: fixed !important;
+    position: fixed;
+    height: auto;
+    object-fit: contain;
+    opacity: .85;
+    mix-blend-mode: screen;
+    pointer-events: none;
 }
 
-/* Keep each flower in place */
+/* DESKTOP FLOWER POSITIONS */
 
 .flower1 {
-    top: 5%;
-    left: -10px;
-    transform: rotate(-15deg) !important;
+    width: 105px;
+    top: 7%;
+    left: 3%;
+    transform: rotate(-15deg);
 }
 
 .flower2 {
-    top: 30%;
-    right: -15px;
-    transform: rotate(12deg) !important;
+    width: 145px;
+    top: 32%;
+    right: 2%;
+    transform: rotate(12deg);
 }
 
 .flower3 {
+    width: 135px;
     bottom: 2%;
-    left: -10px;
-    transform: rotate(10deg) !important;
+    left: 5%;
+    transform: rotate(10deg);
 }
 
 .flower4 {
-    bottom: 5%;
-    right: -12px;
-    transform: rotate(-12deg) !important;
+    width: 125px;
+    bottom: 12%;
+    right: 4%;
+    transform: rotate(-12deg);
 }
+
 /* MAIN PAGE */
 
 #mainPage {
-    display: block;
     position: relative;
     z-index: 2;
     min-height: 100vh;
@@ -104,7 +127,6 @@ body {
 }
 
 @keyframes fadeIn {
-
     from {
         opacity: 0;
         transform: translateY(20px);
@@ -114,7 +136,6 @@ body {
         opacity: 1;
         transform: translateY(0);
     }
-
 }
 
 /* TITLE */
@@ -137,8 +158,7 @@ body {
     margin: 0 auto 35px;
 }
 
-
-    /* VERTICAL IMAGE GALLERY */
+/* IMAGE GALLERY */
 
 .gallery {
     display: flex;
@@ -158,14 +178,9 @@ body {
     object-fit: contain;
     border-radius: 15px;
     box-shadow: 0 8px 25px rgba(166, 111, 120, .15);
-    transition: transform .3s ease;
 }
 
-.gallery img:hover {
-    transform: scale(1.03);
-}
-
-/* TABLET */
+/* TABLET AND MOBILE */
 
 @media (max-width: 768px) {
 
@@ -190,64 +205,29 @@ body {
         max-width: 350px;
     }
 
-    /* Smaller flowers */
-
-    .flower1 {
-        width: 75px;
-        top: 5%;
-        left: -5px;
-    }
-
-    .flower2 {
-        width: 95px;
-        top: 32%;
-        right: -10px;
-    }
-
-    .flower3 {
-    width: 90px;
-    bottom: 2%;
-    left: -5px;
-}
-
-    .flower4 {
-        width: 85px;
-        bottom: 12%;
-        right: -8px;
-    }
-
-}
-
-/* SMALL PHONES */
-
-/* MOBILE FLOWER DECORATIONS */
-
-@media (max-width: 768px) {
-
     .flower1 {
         width: 100px;
-        top: 2%;
-        left: -8px;
+        top: 5%;
+        left: -10px;
     }
 
     .flower2 {
         width: 125px;
-        top: 28%;
+        top: 30%;
         right: -15px;
     }
 
     .flower3 {
         width: 100px;
         bottom: 2%;
-        left: -8px;
+        left: -10px;
     }
 
     .flower4 {
         width: 110px;
         bottom: 5%;
-        right: -10px;
+        right: -12px;
     }
-
 }
 
 /* SMALL PHONES */
@@ -256,111 +236,35 @@ body {
 
     .flower1 {
         width: 85px;
-        top: 2%;
-        left: -8px;
     }
 
     .flower2 {
         width: 105px;
-        top: 28%;
-        right: -12px;
     }
 
     .flower3 {
         width: 85px;
-        bottom: 2%;
-        left: -8px;
     }
 
     .flower4 {
         width: 95px;
-        bottom: 5%;
-        right: -10px;
     }
-
 }
 
-/* FORCE MOBILE FLOWER SIZES */
-
-@media screen and (max-width: 768px) {
-
-    .flower-decor img.flower1 {
-        width: 115px !important;
-        top: 5% !important;
-        left: -10px !important;
-    }
-
-    .flower-decor img.flower2 {
-        width: 145px !important;
-        top: 30% !important;
-        right: -15px !important;
-    }
-
-    .flower-decor img.flower3 {
-        width: 115px !important;
-        bottom: 2% !important;
-        left: -10px !important;
-    }
-
-    .flower-decor img.flower4 {
-        width: 125px !important;
-        bottom: 5% !important;
-        right: -12px !important;
-    }
-
-}
-
-@media screen and (max-width: 430px) {
-
-    .flower-decor img.flower1 {
-        width: 100px !important;
-    }
-
-    .flower-decor img.flower2 {
-        width: 125px !important;
-    }
-
-    .flower-decor img.flower3 {
-        width: 100px !important;
-    }
-
-    .flower-decor img.flower4 {
-        width: 110px !important;
-    }
-
-}
-/* KEEP FLOWERS FIXED WHILE SCROLLING */
-
-.flower-decor {
-    position: fixed !important;
-    inset: 0;
-    width: 100%;
-    height: 100vh;
-    height: 100dvh;
-    pointer-events: none;
-    overflow: hidden;
-    z-index: 1;
-    transform: none !important;
-}
-
-.flower-decor img {
-    position: absolute !important;
-}
 </style>
 </head>
 
 <body>
 
-<!-- SCATTERED LILIES -->
+<!-- FLOWERS -->
 
 <div class="flower-decor">
-
-   <img src="lily1.png" class="flower1">
-<img src="lily2.png" class="flower2">
-<img src="lily3.png" class="flower3">
-<img src="lily4.png" class="flower4">
-
+    <img src="lily1.png" class="flower1" alt="Pink lily">
+    <img src="lily2.png" class="flower2" alt="Lily bouquet">
+    <img src="lily3.png" class="flower3" alt="Pink lilies">
+    <img src="lily4.png" class="flower4" alt="Pink lily">
 </div>
+
 <!-- FLOATING HEARTS -->
 
 <div class="hearts" id="hearts"></div>
@@ -374,9 +278,7 @@ body {
     </h1>
 
     <p class="main-message">
-
         <!-- REPLACE THIS WITH YOUR MESSAGE -->
-
     </p>
 
     <!-- IMAGE GALLERY -->
@@ -398,8 +300,6 @@ body {
 <!-- JAVASCRIPT -->
 
 <script>
-
-// FLOATING HEARTS
 
 const hearts = document.getElementById("hearts");
 
