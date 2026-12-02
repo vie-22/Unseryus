@@ -348,7 +348,56 @@ body {
     }
 
 }
+/* KEEP FLOWERS FIXED WHILE SCROLLING */
 
+.flower-decor {
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    height: 100dvh;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.flower-decor img {
+    position: absolute !important;
+}
+
+/* Mobile adjustment */
+
+@media screen and (max-width: 768px) {
+    .flower-decor {
+        position: fixed !important;
+        inset: 0;
+    }
+
+    .flower1 {
+        position: absolute !important;
+        top: 5% !important;
+        bottom: auto !important;
+    }
+
+    .flower2 {
+        position: absolute !important;
+        top: 30% !important;
+        bottom: auto !important;
+    }
+
+    .flower3 {
+        position: absolute !important;
+        bottom: 2% !important;
+        top: auto !important;
+    }
+
+    .flower4 {
+        position: absolute !important;
+        bottom: 5% !important;
+        top: auto !important;
+    }
+}
 </style>
 </head>
 
