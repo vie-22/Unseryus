@@ -24,10 +24,29 @@
 
     body {
       min-height: 100vh;
-      background: #F5EBDD;
+      background-color: #EADCC5;
+      background-image:
+        radial-gradient(ellipse at 15% 20%, rgba(255,255,255,0.42), transparent 45%),
+        radial-gradient(ellipse at 85% 35%, rgba(155,119,77,0.13), transparent 40%),
+        radial-gradient(ellipse at 35% 75%, rgba(255,255,255,0.28), transparent 40%),
+        radial-gradient(ellipse at 90% 90%, rgba(140,105,68,0.12), transparent 45%),
+        linear-gradient(135deg, #F4E9D6, #E9D9BF 45%, #F2E5D0 75%, #E5D3B8);
       font-family: 'Poppins', sans-serif;
       overflow-x: clip;
       position: relative;
+    }
+
+    /* SUBTLE PAPER GRAIN */
+    body::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      min-height: 100%;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.17;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.32'/%3E%3C/svg%3E");
+      background-size: 180px 180px;
     }
 
     /* FLOATING HEARTS */
@@ -55,9 +74,11 @@
         transform: translateY(0);
         opacity: 0;
       }
+
       15%, 85% {
         opacity: 0.16;
       }
+
       100% {
         transform: translateY(-110vh);
         opacity: 0;
@@ -128,8 +149,10 @@
       color: #684d50;
       font-size: 15px;
       line-height: 1.9;
-      background: rgba(255, 255, 255, 0.4);
+      background: rgba(255, 250, 239, 0.48);
+      border: 1px solid rgba(150, 117, 78, 0.13);
       border-radius: 18px;
+      box-shadow: 0 4px 15px rgba(100, 75, 45, 0.06);
     }
 
     /* IMAGE GALLERY */
