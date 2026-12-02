@@ -21,12 +21,12 @@
 
 html {
     min-height: 100%;
+    overflow-x: clip;
 }
 
 body {
     font-family: 'Poppins', sans-serif;
     background: #F5EBDD;
-    overflow-x: hidden;
     min-height: 100vh;
 }
 
@@ -35,9 +35,6 @@ body {
 .hearts {
     position: fixed;
     inset: 0;
-    width: 100%;
-    height: 100vh;
-    height: 100dvh;
     pointer-events: none;
     overflow: hidden;
     z-index: 1;
@@ -49,7 +46,6 @@ body {
     color: #C98D9D;
     animation: float linear infinite;
     opacity: .4;
-    pointer-events: none;
 }
 
 @keyframes float {
@@ -64,23 +60,19 @@ body {
     }
 }
 
-/* FLOWER DECORATIONS */
+/* FIXED FLOWERS */
 
-.flower-decor {
-    pointer-events: none;
-}
-
-.flower-decor img {
-    position: fixed;
+.fixed-flower {
+    position: fixed !important;
     display: block;
     height: auto;
     object-fit: contain;
     opacity: 1;
     pointer-events: none;
-    z-index: 10;
+    z-index: 1000;
 }
 
-/* LAPTOP AND DESKTOP FLOWERS */
+/* LAPTOP FLOWERS */
 
 .flower1 {
     width: 75px;
@@ -140,13 +132,12 @@ body {
     margin: 0 auto 35px;
 }
 
-/* VERTICAL IMAGE GALLERY */
+/* IMAGE GALLERY */
 
 .gallery {
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
     gap: 25px;
     width: 100%;
     max-width: 600px;
@@ -162,7 +153,7 @@ body {
     box-shadow: 0 8px 25px rgba(166, 111, 120, .15);
 }
 
-/* TABLET AND MOBILE */
+/* MOBILE */
 
 @media (max-width: 768px) {
 
@@ -216,21 +207,11 @@ body {
 
 @media (max-width: 430px) {
 
-    .flower1 {
-        width: 85px;
-    }
+    .flower1 { width: 85px; }
+    .flower2 { width: 105px; }
+    .flower3 { width: 85px; }
+    .flower4 { width: 95px; }
 
-    .flower2 {
-        width: 105px;
-    }
-
-    .flower3 {
-        width: 85px;
-    }
-
-    .flower4 {
-        width: 95px;
-    }
 }
 
 </style>
@@ -238,16 +219,12 @@ body {
 
 <body>
 
-<!-- FLOWERS -->
+<!-- FLOWERS DIRECTLY INSIDE BODY -->
 
-<div class="flower-decor">
-
-    <img src="lily1.png" class="flower1" alt="Pink lily">
-    <img src="lily2.png" class="flower2" alt="Lily bouquet">
-    <img src="lily3.png" class="flower3" alt="Pink lilies">
-    <img src="lily4.png" class="flower4" alt="Pink lily">
-
-</div>
+<img src="lily1.png" class="fixed-flower flower1" alt="Pink lily">
+<img src="lily2.png" class="fixed-flower flower2" alt="Lily bouquet">
+<img src="lily3.png" class="fixed-flower flower3" alt="Pink lilies">
+<img src="lily4.png" class="fixed-flower flower4" alt="Pink lily">
 
 <!-- FLOATING HEARTS -->
 
@@ -265,23 +242,17 @@ body {
         <!-- REPLACE THIS WITH YOUR MESSAGE -->
     </p>
 
-    <!-- IMAGE GALLERY -->
-
     <div class="gallery">
 
         <img src="image1.jpg" alt="Our picture 1">
-
         <img src="image2.jpg" alt="Our picture 2">
-
         <img src="image3.jpg" alt="Our picture 3">
-
-        <!-- ADD MORE PICTURES HERE -->
 
     </div>
 
 </div>
 
-<!-- JAVASCRIPT -->
+<!-- FLOATING HEART SCRIPT -->
 
 <script>
 
